@@ -1,0 +1,16 @@
+{
+  "name": "bare-transport",
+  "version": "1.0.0",
+  "description": "Bare transport backend for Scramjet",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "bare-server-node --port $PORT --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@tomphttp/bare-server-node": "^2.0.2"
+  },
+  "license": "GPL-3.0-or-later"
+}
